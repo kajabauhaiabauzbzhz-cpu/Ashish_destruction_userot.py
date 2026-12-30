@@ -1,6 +1,9 @@
-Telethon
-aiohttp
+telethon
 motor
+pymongo
 dnspython
-psutil
+certifi
 gTTS
+aiohttp
+SpeechRecognition
+pydub
